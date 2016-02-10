@@ -44,11 +44,11 @@ Järjestelmällä pitää olla tieto asiakkaan käyttäjätunnuksista ja laittee
   * 2	Palvelin tarkastaa käyttäjätiedot ja hyväksyy kirjautumisen
   * 3	Asiakas valitsee petcapsule laitteensa ja yhdistää puhelun
   * 4	Palvelin yhdistää asiakkaan puhelimen valittuun petcapsule laitteeseen
-  * 5	
+  * 5	Toiminnan jälkeen asiakas katkaisee yhteyden petcapsule laiteeseen
 
 ### Poikkeukset
  
-   * P1	
+   * P1	Yhdistäminen Petcapsule laiteeseen ei onnistu
 
 Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
 HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
