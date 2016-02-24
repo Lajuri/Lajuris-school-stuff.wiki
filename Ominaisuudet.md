@@ -1,11 +1,11 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Livekuva
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: Juho Askola
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
+Käyttäjä lähettää pet capsule laitteestaan livekuvaa pet capsule nettisivuille tai mobiiliohjelmaan. Livekuvaa pystyy jakamaan muiden pet capsule käyttäjien kanssa. Käyttäjä voi myös itse käyttää livekuvaa matkalla ilman erillistä puhelua.
 
 
 ### Käyttötapaukset (Use Cases)
@@ -18,8 +18,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* Katsojat haluavat kommentoida lähetystä
+* Käyttäjä haluaa 
 #3
 
 ### Käyttöliittymänäkymä/mock
@@ -29,13 +29,13 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä pystyy aloittamaan ja keskeyttämään lähetyksen etänä
+* Lähetyksen laatua pystyy muutamaan
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-* Uuden tervehdysviestin generointi saa kestää < 0.5 s
-* 
+* Lähetykseen ei pääse ulkopuoliset
+* Lähetys pitää toimia myös hitaammalla yhteydellä
 
 ### Ominaisuuteen liittyvät rajaukset
 
@@ -44,7 +44,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Testauksessa huomioitavaa:
 
-* Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
+* Huomioitava erillaisten yhteyksien ja laitteiden toimivuus
 * 
 
 
