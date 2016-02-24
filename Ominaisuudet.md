@@ -125,8 +125,9 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Alustavat käyttäjätarinat (User Storys)
 
-* 
-*  
+* Käyttäjä haluaa että keskustelut pysyvät yksityisinä.
+* Käyttäjä ei halua vahigossa yhdistää esim. johnkin 3. osapuolen huijauspalveluun.
+* Käyttäjä haluaa palvelun olevan helppokäyttöinen ettei avunpyyntö ole hankalaa. 
 #3
 
 ### Käyttöliittymänäkymä/mock
