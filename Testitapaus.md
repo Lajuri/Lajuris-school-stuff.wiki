@@ -1,8 +1,8 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: NarsuMan
+  * Testitapauksen suunnittelija: Lajuri
   * Testitapauksen hyväksyjä:
-  * Luontipvm : 26.06.2015
+  * Luontipvm : 23.03.2016
 
 ### Päivityshistoria
 
@@ -13,7 +13,7 @@ Testataan HelpDeskiin yhdistäminen
 
 ### Testin tavoite
 
-Tarkistetaan että yhdistäminen HelpDeskiin toimii nopeasti ja luotettavasti.
+Testataan että yhdistäminen HelpDeskiin toimii nopeasti ja luotettavasti.
 
 ### Linkit
 
