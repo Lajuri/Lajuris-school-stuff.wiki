@@ -19,7 +19,7 @@ Testataan että yhdistäminen HelpDeskiin toimii nopeasti ja luotettavasti.
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
   * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Ominaisuus: [XXXXX](https://github.com/Lajuri/Lajuris-school-stuff/wiki/Ominaisuudet)
 
 ### Alkutilanne (Pre-state): 
 
