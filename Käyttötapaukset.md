@@ -12,7 +12,7 @@ http://www.jhs-suositukset.fi/web/guest/jhs/recommendations/173
 Kiitokset alkuperäisen tekijöille!
 
 
-## Petcapsule puhelu kotiin
+## Petcapsule Video puhelu
 
 Käyttäjä soittaa petcapsule appillä puhelun kotiinsa petcapsule laitteeseen
 
