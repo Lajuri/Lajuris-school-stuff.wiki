@@ -18,13 +18,13 @@ Käyttäjä soittaa petcapsule appillä puhelun kotiinsa petcapsule laitteeseen
 
 ## Kuva
 
-![](http://i.imgur.com/u6PWIpw.jpg)
+![](https://camo.githubusercontent.com/e79269a4fef5df38d1195e8361d51735faaf980e/687474703a2f2f692e696d6775722e636f6d2f37484a666d4f482e6a7067)
 
-###Laatija	Kirjataan laatijan nimi.
+###Laatija	Juho "Lajuri" Askola
 
   * 10.02.2016/versio 0.1
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * Prosessi	
+  * Asiakkaan tuotteen käyttö
 	
 ### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
 
@@ -48,26 +48,15 @@ Järjestelmällä pitää olla tieto asiakkaan käyttäjätunnuksista ja laittee
 
 ### Poikkeukset
  
-   * P1	Yhdistäminen Petcapsule laiteeseen ei onnistu
+   * P1	Puhelun yhdistäminen ei onnistu
+Pet capsule antaa virheilmoituksen
 
-Esim. P1 Järjestelmä ilmoittaa käyttäjälle, että tiedoissa on eroja. Järjestelmä näyttää käyttäjän syöttämät ja yleisrekisterijärjestelmästä saadut tiedot rinnakkain käsittelijän ruudulla.
-HUOM! Poikkeukset numeroidaan ja kukin sijoitetaan omaan ”lokeroon” ”, jotta niihin voidaan viitata tekstikuvauksesta.(Esim. P1) 
-Poikkeukseen kirjoitetaan vain poikkeus, ei tilannetta/käsittelysääntöä, joka johtaa poikkeukseen, ne on kirjoitettu tekstikuvaukseen tai tarvittaessa käsittelysääntöön. 
 
-Oletusarvoisesti käyttötapauksen suoritus keskeytyy poikkeukseen. Jos ei, siitä on mainittava.
-
-  * P2	
 	
 ### Lopputulos	
 
-Kuvataan mikä on käyttötapauksen lopputulos. Esim. Asiakkaan tietoja on päivitetty. Tiedot on tallennettu tietokantaan. Asiakkaalle on lähetetty vahvistus tietojen päivittämisestä.
-Muut vaatimukset v1	Kuvataan mitä muita vaatimuksia käyttötapaukselle asetetaan toiminnallisten vaatimusten lisäksi.
-Esim. Asiakastietojen haku perustietorekisteristä ei saa kestää yli 25sek.
-v2	
-v3	
+Asiakas on suorittanut puhelun onnistuneesti pet capsule laitteeseen
 
-### Käyttötiheys	Kuvataan, kuinka usein käyttötapausta suoritetaan..
+### Käyttötiheys	
 
-Esim. Muutoksia tehdään n.100/päivässä
-
-### Muuta	Kuvataan muita käyttötapaukseen liittyviä oleellisia tietoja, kuten avoimia asioita, viittauksia käytettäviin koodistoihin jne.
+1-3 kertaa päivässä
